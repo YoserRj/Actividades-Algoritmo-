@@ -19,5 +19,11 @@ function calcular (){
     const primerValor = Number(inputPrimer.value);
 
     // Aqui va la formula que va hacer la operacion
-    const formulaFh = (primerValor*9/5)+32; 
+    const formulaFh = (primerValor*9/5)+32;
+
+    // muestra el resultado de la pagina.
+    cajaResultado.innerHTML = "el valor conversion: " "<b>" + formulaFh + "</b><br>";
+
 }
+
+inputPrimer.addEventListener("input", calcular);

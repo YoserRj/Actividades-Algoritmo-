@@ -1,0 +1,38 @@
+<!-- el declaracion documento html -->
+<!DOCTYPE html>
+<!-- idioma que utiliza -->
+<html lang="en">
+<!-- permite tiulo y palabras clave -->
+<head>
+    <!-- permite  cualquier tipo caracter -->
+    <meta charset="UTF-8">
+    <!-- esto permite adtarse a varia de dispositivos -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- este es el que permite ver el titulo de la pestaña de la pagina web -->
+    <title>suma3valores</title>
+
+    <link rel="stylesheet" href="pagina01">
+  <!-- Provee información general de configuración de la página web    -->
+</head>
+<!-- Es el contenido de un documento HTML, solo puede haber un elemento, el cuerpo de la página -->
+<body>
+    <!-- este es el titulo principal de la pagina -->
+    <h1>Ejercicio 02: suma de tres numero</h1>
+
+    <!-- Este es el que cierra el contenido del documento, del cuerpo    -->
+    <p class="cuadrito">Escriba los 3 valores: se sumaran. </p>
+
+    <!-- este es el input es el que aparece en la pagina para ingresar valor -->
+    <!-- type es definir que tipo de datos va ingresar -->
+     <!-- placeholder es sirve para tener un espacio vacio, hasta que el usuario digite algun valor y la muestra del cuadrito  -->
+    <input type="number" id="primerValor" placeholder="Primer valor">
+    <input type="number" id="segundoValor" placeholder="Segundo valor">
+    <input type="number" id="tercerValor" placeholder="Tercer valor">
+
+    <!-- // este es la caja  -->
+    <div class="MuestCaja" id="resultado">Escribe los 3 valores:</div>
+
+    <!-- esta linea llama al el archivo javaScript -->
+    <script src="02_Suma03.js"></script>
+<!-- Este es el que termine todo el HTML y que finaliza todo -->
+</html>
