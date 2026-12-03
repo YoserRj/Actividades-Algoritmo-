@@ -14,7 +14,7 @@ function calcular() {
     // Si el valor es vacio o nada, por cada uno de los valores, retornar o no hacer nada
     if (inputPrimer.value === ""|| inputSegundo.value === ""|| inputTercero.value === "") {
         // esta no escribir los 3 valores no hace nadaa
-        cajaResultado.textContent = "escibe los 3 valores";
+        cajaResultado.textContent = "Favor ingresar los 3 valores";
         return;
     }
 

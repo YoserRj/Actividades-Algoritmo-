@@ -1,0 +1,60 @@
+*{
+    /* la separacion el encabezado, algo asi */
+    margin: 5px;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    padding: 20px px;
+}
+
+h1{
+    /* el primer titulo, cambia color tamaño y estilo y*/
+    color: rgb(1, 7, 7);
+    font-size: 30px;
+    /* La separacion */
+    margin-bottom: 15px;
+}
+
+/* este es el segundo titulo de la p*/
+.Titu{
+    color: #000000;
+    margin-bottom: 20PX;
+}
+
+/* ESTE ES LO QUE SE ESCRIBE y el color de las letras o el recuadro */
+input {
+    /* separacion */
+    margin: 5px;
+    /* tamaño del cuadro de digitacion */
+    padding: 15px 15px;
+    /* bordes de los cuadros y color */
+    border: 2px solid;
+    border-bottom: px solid teal;
+    /* letra de los cuadros interior color */
+    color: rgb(15, 39, 39);
+    border-radius: 3px;
+}
+/* este es el cuadro de respuesta, color de letras y borde de el cuadro */
+.mirar{
+    /* el color del cuadro es este */
+    background-color: rgb(175, 191, 212);
+    /* este es el color de las letras */
+    color: rgb(255, 255, 255);
+    /* la largo del cuadro de resultado, en horizotal, escala */
+    width: 400px;
+    /* margin: este es la posicion vertical donde va ubicado en la pagina */
+    /* el auto mover en una esquina */
+    margin: 10px auto 0;
+    /* lo largo en vertical, escale o ancho en vertical */
+    padding: 10px;
+    /* la alinacion de las letras, como centrado de lado izquierdo, de lado derecho */
+    text-align: center;
+    /* el color del borde del cuadro de reultasdo  y tambien el grosor*/
+    border: 3px solid rgb(80, 181, 256);
+    /* las esquinas del cuadro del resultado, que tenga curvas */
+    border-radius: 10px;
+    line-height: 2;
+}

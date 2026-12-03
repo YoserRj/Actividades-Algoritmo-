@@ -4,7 +4,7 @@
 // multiplicar las restas
 //dividir la suma inicial por la multiplicacion
 
-const inputPrimer = document.getElementById("numeroprimero");
+const inputPrimer = document.getElementById("numerouno");
 const inputSegundo = document.getElementById("numerodos");
 const inputTercero = document.getElementById("numerotres");
 const inputCuarto = document.getElementById("numerocuadro");
@@ -17,7 +17,7 @@ function calcular (){
         return;
     }
 
-    const numeroprimero = Number(inputPrimer.value);
+    const numerouno = Number(inputPrimer.value);
     const numerodos = Number(inputSegundo.value);
     const numerotres = Number(inputTercero.value);
     const numerocuadro = Number(inputCuarto.value);
@@ -25,10 +25,10 @@ function calcular (){
 
 
     // la suma de los 5 
-    const sumaCind = numeroprimero + numerodos + numerotres + numerocuadro + numerocinco;
+    const sumaCind = numerouno + numerodos + numerotres + numerocuadro + numerocinco;
 
     // la resta de los 3 primeros
-    const restTre = numeroprimero - numerodos - numerotres;
+    const restTre = numerouno - numerodos - numerotres;
 
     // la resta de los 2 ultimos
     const resdos = numerocuadro - numerocinco;
